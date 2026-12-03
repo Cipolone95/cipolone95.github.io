@@ -34,5 +34,8 @@ A curated list of great books I have read this year.
 - The Simple Path to Wealth by JL Collins
 - This Body isn't Big Enough for both of Us by Edgar Cantero
 - Never Split the Difference by Chris Voss
+- The Seven Pillars of Catholic Spirituality by Matthew Kelly
+- Where You'll Find Me by Ty Gagne
+- Carl's Doomsday Scenario by Matt Dinniman
 
 
